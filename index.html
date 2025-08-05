@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Crypton games</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=0"/>
+    <meta name="description" content="RPS is the first project from our roadmap . Everbody knows this classic and I am sure that all of us played it many times , when the situation needed a clear winner . Well, now all of you can play it for real cash , in the form of our native token , $RPS ."/>
+
+
+    <style>
+        .loader-first {position: fixed; left: 0; top: 0; width: 100%; height: 100%; z-index: 9999; background: #fff; display: flex; flex-flow: column; justify-content: center; text-align: center;}
+        .loader-first p {margin-top: 1em; font-size: 20px; font-weight: bold; line-height: 28px;}
+        @media (min-width: 767px) {
+            .loader-first div {width: 150px; height: 150px; background: url('/assets/images/shurooq.gif') no-repeat center center; margin: 0 auto;}
+        }
+        .alert-warnning {position: fixed;  top: 0; left: 0; z-index: 999999; display: flex; justify-content: center; align-items: center; width: 100%; height: 100%; font-size: 20px;
+            text-transform: uppercase; text-align: center; line-height: 1.5em; font-weight: 700; color: #fff; background: #000; overflow: hidden;}
+        .alert-warnning p {position: absolute; left: 50%; top: 50%; font-size: 18px; transform: translate(-50%, -50%);}
+    </style>
+
+    <link rel="icon" href="assets/images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Nunito+Sans:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="assets/css/vendors/bootstrap.min.css" rel="stylesheet" type="text/css">
+    <link href="assets/css/vendors/bootstrap-select.min.css" rel="stylesheet" type="text/css">
+    <link href="assets/css/vendors/swiper.min.css" rel="stylesheet" type="text/css">
+    <link href="assets/css/vendors/fancybox.css" rel="stylesheet" type="text/css">
+    <link href="assets/css/vendors/aos.css" rel="stylesheet" type="text/css">
+    <link href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" rel="stylesheet" type="text/css">
+    <link href="assets/css/custom.min.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+<div id="portrait-warnning" class="alert-warnning" style="display: none"><p>For an optimal experience please<br> rotate your device to portrait mode</p></div>
+
+<header>
+    <div class="container">
+        <div class="header__wrap">
+            <div class="brand-logo">
+                <a href="#home">
+                    <img src="assets/images/logo.svg" width="143" height="50" alt="Empower Women NFT"/>
+                </a>
+            </div>
+            <div class="navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#present">RPS</a></li>
+                    <li><a href="#tokenomics">Tokenomics</a></li>
+                    <li><a href="#future">Future projects</a></li>
+                    <li><a href="#roadmap">Roadmap</a></li>
+                    <li class="mob__view"><a href="javascript:;">Presale</a></li>
+                    <li class="mob__view"><a href="javascript:;">connect</a></li>
+                </ul>
+            </div>
+            <div class="header__button">
+                <a href="javascript:" class="head__btn">Presale</a>
+                <div class="cta" data-aos="fade-down">
+                    <a href="javascript:" class="btn__anchor">connect</a>
+                </div>
+
+            </div>
+            <div class="toogle-wrap"><div class="toggle-menu"><a href="javascript:"><span></span><span></span><span></span><span></span></a></div></div>
+        </div>
+    </div>
+</header>
+
+
+<main>
+    <section id="home" class="hero--section">
+        <div class="container">
+            <div data-aos="fade-down" data-aos-duration="1000" class="banner__image">
+                <img src="assets/images/banner__img.png">
+            </div>
+            <div data-aos="fade-up" data-aos-duration="1000" class="banner__content">
+                <div class="head__social">
+                    <a href="javascript:;"><img src="assets/images/h-social.svg" width="18" height="15" alt=""/></a>
+                </div>
+                <h3>CRYPTON GAMES</h3>
+                <h2>Classic <span>games with</span> crypto prizes</h2>
+                <p>Here at Crypton Games , our team aims to create a platform where you will be able to play the all-time classics with your friends , with total strangers or even with artificial intelligence . The catch ? You will be able to set a prize for the game . Winner takes all !  Each game will have it's own native token and we aim to add a new game every 14 days .</p>
+                <div class="banner__button">
+                    <a href="javascript:" class="btn__banner"><img src="assets/images/banner-btn.svg"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="present" class="present--section">
+        <div class="container">
+            <div data-aos="fade-up" data-aos-duration="1000" class="present__head">
+                <h2>We are proud to present our first game</h2>
+            </div>
+            <div class="present__wrap">
+                <div data-aos="fade-up" data-aos-duration="1000" class="present__image">
+                    <img src="assets/images/present-image.png">
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" class="present__text">
+                    <h2>Rock, Paper, Scissors</h2>
+                    <p>RPS is the first project from our roadmap . Everbody knows this classic and I am sure that all of us played it many times , when the situation needed a clear "winner" . Well, now all of you can play it for real cash , in the form of our native token , $RPS .
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="tokenomics" class="tokenomics--section">
+        <div class="container">
+            <div data-aos="fade-up" data-aos-duration="1000" class="tokenomics__head">
+                <h2>RPS Tokenomics</h2>
+            </div>
+            <div class="tokenomics__wrap">
+                <div data-aos="fade-up" data-aos-duration="1000" class="tokenomics__box">
+                    <h3>Total supply 1-Billion</h3>
+                    <div class="tokenomics__box__image">
+                        <img src="assets/images/tokenomic-image1.png">
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" class="tokenomics__box">
+                    <h3>Total Allocation</h3>
+                    <div class="tokenomics__box__image">
+                        <img src="assets/images/tokenomic-image2.png">
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" class="tokenomics__box">
+                    <h3>Presale Funding Allocation</h3>
+                    <div class="tokenomics__box__image">
+                        <img src="assets/images/tokenomic-image3.png">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="future" class="future--section">
+        <div class="container">
+            <div class="future__wrap">
+                <div data-aos="fade-up" data-aos-duration="1000" class="future__text">
+                    <h3>Battleship</h3>
+                    <h2>Future Project</h2>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" class="future__image">
+                    <img src="assets/images/future-image.png">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="roadmap" class="roadmap--section">
+        <div class="container">
+            <div data-aos="fade-up" data-aos-duration="1000" class="roadmap__head">
+                <div class="roadmap__image">
+                    <img src="assets/images/roadmap-image.png">
+                </div>
+                <div class="roadmap__text">
+                    <h2>Crypton Roadmap</h2>
+                </div>
+            </div>
+            <div data-aos="fade-up" data-aos-duration="1000" class="roadmap__wrap">
+                <div class="roadmap__item">
+                    <div class="item__head">
+                        <h2>Phase 1</h2>
+                    </div>
+                    <div class="item__content">
+                        <ul>
+                            <li>Website</li>
+                            <li>Early RPS Development</li>
+                            <li>RPS BETA website integration</li>
+                            <li>Telegram Group</li>
+                            <li>Whitepaper</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="roadmap__item">
+                    <div class="item__head">
+                        <h2>Phase 2</h2>
+                    </div>
+                    <div class="item__content">
+                        <ul>
+                            <li>Early Marketing</li>
+                            <li>Presale for RPS</li>
+                            <li>Live Launch</li>
+                            <li>Play2Earn Implementation</li>
+                            <li>CEX Listing</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="roadmap__item">
+                    <div class="item__head">
+                        <h2>Phase 3</h2>
+                    </div>
+                    <div class="item__content">
+                        <ul>
+                            <li>Whitepaper V2</li>
+                            <li>Announcing full list of projects for 2022</li>
+                            <li>Influencer Parnerships</li>
+                            <li>Crypton Mobile</li>
+                            <li>Crypton Wallet</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="roadmap__item">
+                    <div class="item__head">
+                        <h2>Phase 4</h2>
+                    </div>
+                    <div class="item__content">
+                        <ul>
+                            <li>Early Marketing</li>
+                            <li>Presale for RPS</li>
+                            <li>Live Launch</li>
+                            <li>Play2Earn Implementation</li>
+                            <li>CEX Listing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tabs--section">
+        <div class="container-new">
+            <div class="tab__main">
+                <div class="container">
+                    <ul id="tabs" class="nav nav-tabs" role="tablist">
+                        <li class="nav-item">
+                            <a id="tab-A" href="#pane-A" class="nav-link active" data-toggle="tab" role="tab"><h3>Paid Media</h3></a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="tab-B" href="#pane-B" class="nav-link" data-toggle="tab" role="tab"><h3>SEO Services</h3></a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="tab-C" href="#pane-C" class="nav-link" data-toggle="tab" role="tab"><h3>Web Development</h3></a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="tab-D" href="#pane-D" class="nav-link" data-toggle="tab" role="tab"><h3>Email Marketing</h3></a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="tab-E" href="#pane-E" class="nav-link" data-toggle="tab" role="tab"><h3>Reputation Management</h3></a>
+                        </li>
+                    </ul>
+                
+                
+                    <div id="content" class="tab-content" role="tablist">
+                        <div id="pane-A" class="card tab-pane fade show active" role="tabpanel" aria-labelledby="tab-A">
+                            <div class="card-header" role="tab" id="heading-A">
+                                <h5 class="mb-0">
+                                    <!-- Note: `data-parent` removed from here -->
+                                    <a data-toggle="collapse" href="#collapse-A" aria-expanded="true" aria-controls="collapse-A">
+                                        <h3>Paid Media</h3>
+                                    </a>
+                                </h5>
+                            </div>
+                
+                            <!-- Note: New place of `data-parent` -->
+                            <div id="collapse-A" class="collapse show" data-parent="#content" role="tabpanel" aria-labelledby="heading-A">
+                                <div class="card-body">
+                                    <div class="tab__content">
+                                        <div class="tab__left">
+                                            <h2>Paid Media</h2>
+                                            <p>Maximizing your advertising budget and reaching the right audience is crucial for success – and it’s what we do best. Our Paid Media Services are built to address these concerns head-on. We maximize your ROI by expertly planning and executing campaigns that use the latest targeting technologies. Platforms like Google Ads, Facebook, and LinkedIn are leveraged for strategic ad placements to ensure timely audience engagement.</p>
+                                            <p>Whether it’s display ads, PPC, or social media marketing, we use a data-driven approach to optimize ad spend, increase click-through rates, and convert prospects into loyal customers. We ensure that every dollar you invest delivers measurable and impactful outcomes for your business. Additionally, we provide detailed reporting and regular insights, ensuring your marketing manager stays informed about your digital marketing projects.</p>
+                                            <div class="tab__button">
+                                                <a href="javascript:"><p>Learn More About Paid Media</p> <img class="btn__arrow" src="assets/images/arrow.svg" alt="Arrow" width="100%" height="100%"></a>
+                                            </div>
+                                        </div>
+                                        <div class="tab__image">
+                                            <img src="assets/images/tab-image.webp" alt="Tab Image" width="100%" height="100%">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                
+                        <div id="pane-B" class="card tab-pane fade" role="tabpanel" aria-labelledby="tab-B">
+                            <div class="card-header" role="tab" id="heading-B">
+                                <h5 class="mb-0">
+                                    <a class="collapsed" data-toggle="collapse" href="#collapse-B" aria-expanded="false" aria-controls="collapse-B">
+                                        <h3>SEO Services</h3>
+                                    </a>
+                                </h5>
+                            </div>
+                            <div id="collapse-B" class="collapse" data-parent="#content" role="tabpanel" aria-labelledby="heading-B">
+                                <div class="card-body">
+                                    <div class="tab__content">
+                                        <div class="tab__left">
+                                            <h2>SEO Services</h2>
+                                            <p>Maximizing your advertising budget and reaching the right audience is crucial for success – and it’s what we do best. Our Paid Media Services are built to address these concerns head-on. We maximize your ROI by expertly planning and executing campaigns that use the latest targeting technologies. Platforms like Google Ads, Facebook, and LinkedIn are leveraged for strategic ad placements to ensure timely audience engagement.</p>
+                                            <p>Whether it’s display ads, PPC, or social media marketing, we use a data-driven approach to optimize ad spend, increase click-through rates, and convert prospects into loyal customers. We ensure that every dollar you invest delivers measurable and impactful outcomes for your business. Additionally, we provide detailed reporting and regular insights, ensuring your marketing manager stays informed about your digital marketing projects.</p>
+                                            <div class="tab__button">
+                                                <a href="javascript:"><p>Learn More About Paid Media</p> <img class="btn__arrow" src="assets/images/arrow.svg" alt="Arrow" width="100%" height="100%"></a>
+                                            </div>
+                                        </div>
+                                        <div class="tab__image">
+                                            <img src="assets/images/tab-image.webp" alt="Tab Image" width="100%" height="100%">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                
+                        <div id="pane-C" class="card tab-pane fade" role="tabpanel" aria-labelledby="tab-C">
+                            <div class="card-header" role="tab" id="heading-C">
+                                <h5 class="mb-0">
+                                    <a class="collapsed" data-toggle="collapse" href="#collapse-C" aria-expanded="false" aria-controls="collapse-C">
+                                        <h3>Web Development</h3>
+                                    </a>
+                                </h5>
+                            </div>
+                            <div id="collapse-C" class="collapse" role="tabpanel" data-parent="#content" aria-labelledby="heading-C">
+                                <div class="card-body">
+                                    <div class="tab__content">
+                                        <div class="tab__left">
+                                            <h2>Web Development</h2>
+                                            <p>Maximizing your advertising budget and reaching the right audience is crucial for success – and it’s what we do best. Our Paid Media Services are built to address these concerns head-on. We maximize your ROI by expertly planning and executing campaigns that use the latest targeting technologies. Platforms like Google Ads, Facebook, and LinkedIn are leveraged for strategic ad placements to ensure timely audience engagement.</p>
+                                            <p>Whether it’s display ads, PPC, or social media marketing, we use a data-driven approach to optimize ad spend, increase click-through rates, and convert prospects into loyal customers. We ensure that every dollar you invest delivers measurable and impactful outcomes for your business. Additionally, we provide detailed reporting and regular insights, ensuring your marketing manager stays informed about your digital marketing projects.</p>
+                                            <div class="tab__button">
+                                                <a href="javascript:"><p>Learn More About Paid Media</p> <img class="btn__arrow" src="assets/images/arrow.svg" alt="Arrow" width="100%" height="100%"></a>
+                                            </div>
+                                        </div>
+                                        <div class="tab__image">
+                                            <img src="assets/images/tab-image.webp" alt="Tab Image" width="100%" height="100%">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="pane-D" class="card tab-pane fade" role="tabpanel" aria-labelledby="tab-D">
+                            <div class="card-header" role="tab" id="heading-D">
+                                <h5 class="mb-0">
+                                    <a class="collapsed" data-toggle="collapse" href="#collapse-D" aria-expanded="false" aria-controls="collapse-D">
+                                        <h3>Email Marketing</h3>
+                                    </a>
+                                </h5>
+                            </div>
+                            <div id="collapse-D" class="collapse" role="tabpanel" data-parent="#content" aria-labelledby="heading-D">
+                                <div class="card-body">
+                                    <div class="tab__content">
+                                        <div class="tab__left">
+                                            <h2>Email Marketing</h2>
+                                            <p>Maximizing your advertising budget and reaching the right audience is crucial for success – and it’s what we do best. Our Paid Media Services are built to address these concerns head-on. We maximize your ROI by expertly planning and executing campaigns that use the latest targeting technologies. Platforms like Google Ads, Facebook, and LinkedIn are leveraged for strategic ad placements to ensure timely audience engagement.</p>
+                                            <p>Whether it’s display ads, PPC, or social media marketing, we use a data-driven approach to optimize ad spend, increase click-through rates, and convert prospects into loyal customers. We ensure that every dollar you invest delivers measurable and impactful outcomes for your business. Additionally, we provide detailed reporting and regular insights, ensuring your marketing manager stays informed about your digital marketing projects.</p>
+                                            <div class="tab__button">
+                                                <a href="javascript:"><p>Learn More About Paid Media</p> <img class="btn__arrow" src="assets/images/arrow.svg" alt="Arrow" width="100%" height="100%"></a>
+                                            </div>
+                                        </div>
+                                        <div class="tab__image">
+                                            <img src="assets/images/tab-image.webp" alt="Tab Image" width="100%" height="100%">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="pane-E" class="card tab-pane fade" role="tabpanel" aria-labelledby="tab-E">
+                            <div class="card-header" role="tab" id="heading-E">
+                                <h5 class="mb-0">
+                                    <a class="collapsed" data-toggle="collapse" href="#collapse-E" aria-expanded="false" aria-controls="collapse-E">
+                                        <h3>Reputation Management</h3>
+                                    </a>
+                                </h5>
+                            </div>
+                            <div id="collapse-E" class="collapse" role="tabpanel" data-parent="#content" aria-labelledby="heading-E">
+                                <div class="card-body">
+                                    <div class="tab__content">
+                                        <div class="tab__left">
+                                            <h2>Reputation Management</h2>
+                                            <p>Maximizing your advertising budget and reaching the right audience is crucial for success – and it’s what we do best. Our Paid Media Services are built to address these concerns head-on. We maximize your ROI by expertly planning and executing campaigns that use the latest targeting technologies. Platforms like Google Ads, Facebook, and LinkedIn are leveraged for strategic ad placements to ensure timely audience engagement.</p>
+                                            <p>Whether it’s display ads, PPC, or social media marketing, we use a data-driven approach to optimize ad spend, increase click-through rates, and convert prospects into loyal customers. We ensure that every dollar you invest delivers measurable and impactful outcomes for your business. Additionally, we provide detailed reporting and regular insights, ensuring your marketing manager stays informed about your digital marketing projects.</p>
+                                            <div class="tab__button">
+                                                <a href="javascript:"><p>Learn More About Paid Media</p> <img class="btn__arrow" src="assets/images/arrow.svg" alt="Arrow" width="100%" height="100%"></a>
+                                            </div>
+                                        </div>
+                                        <div class="tab__image">
+                                            <img src="assets/images/tab-image.webp" alt="Tab Image" width="100%" height="100%">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer--section">
+    <div class="footer__main">
+        <div class="container">
+            <div class="footer__wrap">
+                <div class="footer__logo">
+                    <img src="assets/images/logo.svg" width="121" height="39" alt=""/>
+                </div>
+                <ul class="footer__nav">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#present">RPS</a></li>
+                    <li><a href="#tokenomics">Tokenomics</a></li>
+                    <li><a href="#future">Future projects</a></li>
+                    <li><a href="#roadmap">Roadmap</a></li>
+                </ul>
+                <ul class="social__head">
+                    <li><a href="javascript:;"><img src="assets/images/f-social.svg" width="18" height="15" alt=""/></a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+    <div class="footer__bottom">
+        <div class="container">
+            <div class="footer__bot">
+                <p>© 2021 Crypton Games All rights reserved.</p>
+                <ul class="footer__links">
+                    <li><a href="javascript:;">Privacy Policy</a></li>
+                    <li><a href="javascript:;">Terms & Conditions</a></li>
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Call on All Page -->
+<script src="assets/js/vendors/a-jquery.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js"></script>
+<script src="assets/js/vendors/popper.min.js"></script>
+<script src="assets/js/vendors/c-jquery.inview.min.js"></script>
+<script src="assets/js/vendors/g-bootstrap.min.js"></script>
+<script src="assets/js/vendors/b-css_browser_selector.js"></script>
+<script src="assets/js/vendors/f-fancybox.js"></script>
+<script src="assets/js/vendors/d-swiper.min.js"></script>
+<script src="assets/js/vendors/aos.js"></script>
+
+<!-- custom Javascript for UI -->
+
+
+<script src="assets/js/custom.js"></script>
+<script>
+    AOS.init({
+        offset: 0,
+    });
+</script>
+
+</body>
+
+<style>
+    .nav-tabs {
+    display:none;
+}
+.container-new {
+    width: 1530px;
+    margin: 0 auto;
+}
+.tabs--section .nav-tabs {
+    border-radius: 50px;
+    background: #F4F8FB;
+    border: none !important;
+    outline: none !important;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    padding: 0 70px;
+}
+.tabs--section .nav-link h3 {
+    font-size: 24px;
+    line-height: 34px;
+    color: #83848a;
+    font-weight: 400 !important;
+    margin: 0;
+}
+.nav-tabs .nav-link {
+    padding: 0;
+    padding-top: 26px;
+    padding-bottom: 26px;
+    background: none !important;
+    border: none;
+    position: relative;
+}
+.nav-tabs .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 8px;
+    background: #2D75B9;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    bottom: 0;
+    left: 0;
+    display: none;
+}
+.nav-tabs .nav-link.active::after {
+    display: block;
+}
+.tabs--section .nav-link.active h3 {
+    color: #111019;
+}
+.tabs--section .card-body {
+    padding: 0;
+}
+.tabs--section .tab__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.tabs--section .tab__left h2 {
+    font-size: 30px;
+    line-height: 34px;
+    color: #111019;
+    font-weight: 600;
+    margin-bottom: 39px;
+}
+.tabs--section .tab__left p {
+    font-size: 18px;
+    line-height: 36px;
+    color: #869099;
+}
+.tab__button a {
+    background: #2D75B9;
+    border-radius: 30px;
+    padding: 19px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 30px;
+    width: max-content;
+}
+.tabs--section .tab__button p {
+    font-size: 16px;
+    line-height: 18px;
+    color: #fff;
+    margin: 0;
+}
+img.btn__arrow {
+    width: 15px;
+}
+.tab__main .container {
+    padding: 0 !important;
+}
+.tab__left {
+    width: 49%;
+}
+.tab__image {
+    width: 50%;
+}
+@media(min-width:768px) {
+    .nav-tabs {
+        display: flex;
+    }
+    
+    .card {
+        border: none;
+    }
+
+    .card .card-header {
+        display:none;
+    }  
+
+    .card .collapse{
+        display:block;
+    }
+}
+
+@media(max-width:767px){
+    .tab-content > .tab-pane {
+        display: block !important;
+        opacity: 1;
+    }
+}
+</style>
+</html>
